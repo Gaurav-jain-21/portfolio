@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gaurav Kumar Borad | AI Engineer & Backend Developer Portfolio (RAG, LangChain, Spring Boot)</title>
+<meta name="description" content="Portfolio of Gaurav Kumar Borad, a B.Tech Computer Engineering student from Rajkot, India, building RAG chatbots, agentic AI apps and Spring Boot microservices. Open to AI and backend internships in Japan.">
+<meta name="keywords" content="Gaurav Kumar Borad, AI engineer portfolio, backend developer, RAG chatbot, LangChain, LangGraph, FastAPI, Spring Boot microservices, machine learning student, Rajkot, RK University, Japan internship, Neuron AI Club">
+<meta name="author" content="Gaurav Kumar Borad">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gaurav Kumar Borad | AI Engineer & Backend Developer">
+<meta property="og:description" content="RAG chatbots, agentic AI and microservice backends. Projects, skills and learning journey.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Gaurav Kumar Borad","jobTitle":"AI Engineer and Backend Developer (student)","alumniOf":"RK University","address":{"@type":"PostalAddress","addressLocality":"Rajkot","addressRegion":"Gujarat","addressCountry":"IN"},"knowsAbout":["Retrieval-Augmented Generation","LangChain","LangGraph","FastAPI","Spring Boot","Microservices","Machine Learning","Deep Learning"],"sameAs":["https://github.com/Gaurav-jain-21","https://www.linkedin.com/in/gaurav-kumar-borad-401a03275/","https://leetcode.com/u/GAURAV_KUMAR_BORAD/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F4FB;--ink:#161A33;--mute:#555D7D;--line:#D3D8EE;--card:#FFFFFF;--accent:#4352E0;--sun:#E5383B;--hd:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--bd:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12142A;--ink:#EEF0FF;--mute:#A6ADD2;--line:#2B2F58;--card:#1A1D3B;--accent:#8E99FF;--sun:#FF5A5F;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12142A;--ink:#EEF0FF;--mute:#A6ADD2;--line:#2B2F58;--card:#1A1D3B;--accent:#8E99FF;--sun:#FF5A5F;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--bd)}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:22px;flex-wrap:wrap;padding:20px 0;font-weight:500}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+nav .me{margin-right:auto;color:var(--ink);font:800 20px var(--hd)}
+.hero{position:relative;min-height:80vh;overflow:hidden;border-bottom:1px solid var(--line)}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;padding-top:6vh;padding-bottom:64px;pointer-events:none}
+.hero a,.hero nav{pointer-events:auto}
+h1{font:800 clamp(44px,8.5vw,104px)/.95 var(--hd);letter-spacing:-.03em;margin:7vh 0 24px}
+.lede{font-size:clamp(19px,2.4vw,25px);max-width:30em;margin:0 0 30px;color:var(--ink)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:500;border:2px solid var(--ink)}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--sun)}
+section{padding:84px 0;border-bottom:1px solid var(--line)}
+h2{font:800 clamp(30px,4.5vw,50px)/1.05 var(--hd);letter-spacing:-.02em;margin:0 0 36px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.facts{margin:0;padding:0;list-style:none;border-left:3px solid var(--sun);padding-left:20px}
+.facts li{margin-bottom:14px}.facts b{display:block;font-family:var(--hd)}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.proj h3{font:700 clamp(22px,3vw,32px)/1.15 var(--hd);margin:0 0 8px}
+.proj.big h3{font-size:clamp(28px,4vw,44px)}
+.proj p{margin:0;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;list-style:none;margin:0;padding:0}
+.tags li{padding:3px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:var(--card)}
+.proj a.r{grid-column:2;font-weight:500;color:var(--accent)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px}
+.skills h3{font:700 20px var(--hd);margin:0 0 10px;color:var(--accent)}
+.skills p{margin:0;color:var(--mute)}
+.tl{position:relative;margin:0;padding:0 0 0 34px;list-style:none;border-left:2px solid var(--line)}
+.tl li{position:relative;margin-bottom:34px;max-width:46em}
+.tl li::before{content:"";position:absolute;left:-43px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl li.now::before{background:var(--sun);border-color:var(--sun)}
+.tl h3{font:700 22px var(--hd);margin:0}
+.tl small{display:block;color:var(--sun);font-weight:500;margin-bottom:2px}
+.tl p{margin:4px 0 0;color:var(--mute)}
+.links{display:flex;gap:14px;flex-wrap:wrap}
+footer{padding:36px 0;color:var(--mute);font-size:15px}
+@media (max-width:760px){.about,.proj{grid-template-columns:1fr}.proj a.r{grid-column:1}.hero{min-height:72vh}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="w">
+<nav aria-label="Main"><a class="me" href="#top">Gaurav</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+<h1 id="top">Gaurav Kumar Borad</h1>
+<p class="lede">AI engineer in the making. I build RAG chatbots, agentic apps and microservice backends, and I’m looking for AI and backend internships in Japan.</p>
+<div class="cta"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="https://github.com/Gaurav-jain-21">GitHub profile</a></div>
+</div>
+</header>
+<main>
+<section id="about"><div class="w about">
+<div><h2>About me</h2>
+<p>I’m a Computer Engineering student at RK University in Rajkot, Gujarat, India, aiming for AI and backend engineering roles. I focus on the integration and deployment side of AI: taking models and LLM pipelines and wrapping them in APIs, queues and services that real users can rely on.</p>
+<p>I’m a slow but deep learner. I like to build something small, break it, then rebuild it properly. Every project below comes from that loop.</p></div>
+<ul class="facts">
+<li><b>Education</b>B.Tech Computer Engineering, RK University, 2023–2027, CGPA 8.0</li>
+<li><b>Community</b>Co-founder and coordinator of Neuron, the university’s AI Club</li>
+<li><b>Research</b>TinyML and IoT research internship at RK University, supervised by Prof. Mital Sarvaiya</li>
+<li><b>Location</b>Rajkot, India. Open to relocate to Japan.</li>
+</ul></div></section>
+
+<section id="projects"><div class="w">
+<h2>AI and full-stack projects</h2>
+<article class="proj big"><div><h3>Talent Talk: AI-powered job portal</h3><p>A freelancing and hiring platform for students, built as ten Spring Boot microservices with real-time chat, event streaming, payments and an AI mock-interview module running on a local Llama 3.2 model.</p></div>
+<ul class="tags"><li>Spring Boot</li><li>Kafka</li><li>WebSocket</li><li>JWT + Google OAuth</li><li>Razorpay</li><li>Ollama</li><li>MySQL</li><li>React</li></ul>
+<a class="r" href="https://github.com/Gaurav-jain-21/Talent-Talk-the-Freelancing-Web-Site-for-Student">View Talent Talk on GitHub</a></article>
+<article class="proj"><div><h3>Enterprise multilingual RAG chatbot</h3><p>Lets employees ask questions about internal PDF documents in their own language and get grounded answers.</p></div>
+<ul class="tags"><li>FastAPI</li><li>LangChain</li><li>FAISS</li><li>HuggingFace embeddings</li><li>Groq LLM</li></ul>
+<a class="r" href="https://github.com/Gaurav-jain-21/Rag_Based_Multi_Language_Chatbot">View RAG chatbot on GitHub</a></article>
+<article class="proj"><div><h3>Go-Eat: food delivery platform</h3><p>A microservices-based MERN app with JWT auth, payments, an AI chatbot, real-time order tracking and location-based services.</p></div>
+<ul class="tags"><li>MERN</li><li>FastAPI</li><li>JWT</li><li>Razorpay</li><li>Microservices</li></ul>
+<a class="r" href="https://github.com/Gaurav-jain-21/Go-Eat">View Go-Eat on GitHub</a></article>
+<article class="proj"><div><h3>Document Q&amp;A chatbot</h3><p>Scans your document, stores its content as vectors, and answers questions from it. Built in semester 5.</p></div>
+<ul class="tags"><li>FastAPI</li><li>Gemini API</li><li>ChromaDB</li><li>Streamlit</li></ul>
+<a class="r" href="https://github.com/Gaurav-jain-21/RAG-Based-ChatBot">View chatbot on GitHub</a></article>
+<article class="proj"><div><h3>Deep learning projects</h3><p>A collection of notebooks where I practise neural networks on real datasets.</p></div>
+<ul class="tags"><li>Python</li><li>TensorFlow</li><li>Jupyter</li></ul>
+<a class="r" href="https://github.com/Gaurav-jain-21/Deep-Learning-Projects">View notebooks on GitHub</a></article>
+<article class="proj"><div><h3>spiHungry: my first website</h3><p>Built in semester 4 with PHP: full CRUD, email validation and a Razorpay payment gateway.</p></div>
+<ul class="tags"><li>PHP</li><li>MySQL</li><li>Razorpay</li></ul>
+<a class="r" href="https://github.com/Gaurav-jain-21/spiHungry">View spiHungry on GitHub</a></article>
+</div></section>
+
+<section id="skills"><div class="w">
+<h2>Skills and tech stack</h2>
+<div class="skills">
+<div><h3>AI and machine learning</h3><p>Retrieval-augmented generation, LangChain, LangGraph, LangSmith, agentic AI, generative AI, TensorFlow, Scikit-learn, NumPy, Pandas</p></div>
+<div><h3>Backend and APIs</h3><p>Spring Boot, FastAPI, Node.js, Gin, REST APIs, Kafka, WebSocket, JWT and OAuth2, microservices</p></div>
+<div><h3>Frontend</h3><p>React, JavaScript, TypeScript, HTML, CSS, Flutter, Firebase</p></div>
+<div><h3>Languages</h3><p>Python, Java, C++, JavaScript, TypeScript, Go, SQL, Dart, PHP</p></div>
+<div><h3>Data and tools</h3><p>MySQL, MongoDB, PostgreSQL, Docker, Git, Linux, Postman, Jupyter</p></div>
+</div></div></section>
+
+<section id="journey"><div class="w">
+<h2>My learning journey</h2>
+<ol class="tl">
+<li><small>Semester 4</small><h3>First website in PHP</h3><p>Learned CRUD, validation and payments by building spiHungry.</p></li>
+<li><small>Semester 5</small><h3>First RAG chatbot</h3><p>Moved into AI with FastAPI, ChromaDB and the Gemini API, then practised deep learning in notebooks.</p></li>
+<li><small>Research</small><h3>TinyML and IoT internship</h3><p>Explored machine learning on small, resource-limited devices at RK University.</p></li>
+<li><small>Systems</small><h3>Microservices and real-time apps</h3><p>Built Talent Talk and Go-Eat, learning service discovery, API gateways, Kafka and secure authentication.</p></li>
+<li><small>Applied AI</small><h3>Multilingual enterprise RAG</h3><p>Combined embeddings, FAISS and an LLM into a tool for searching company documents in many languages.</p></li>
+<li><small>Ongoing</small><h3>Neuron AI Club</h3><p>Co-founded and coordinate the university’s AI community, helping other students start building.</p></li>
+<li class="now"><small>Now learning</small><h3>LangGraph, MCP, cloud deployment, model evaluation</h3><p>Turning prototypes into deployed, measured AI systems.</p></li>
+</ol></div></section>
+
+<section id="contact"><div class="w">
+<h2>Let’s build something</h2>
+<p>I’m open to AI engineering and backend internships, especially in Japan, and to collaborations on AI, machine learning and web projects.</p>
+<div class="links"><a class="btn p" href="https://www.linkedin.com/in/gaurav-kumar-borad-401a03275/">LinkedIn</a><a class="btn" href="https://github.com/Gaurav-jain-21">GitHub</a><a class="btn" href="https://leetcode.com/u/GAURAV_KUMAR_BORAD/">LeetCode</a></div>
+</div></section>
+</main>
+<footer><div class="w">© Gaurav Kumar Borad. AI engineer portfolio, Rajkot, India.</div></footer>
+<script>
+(function(){
+var c=document.getElementById('net'),x=c.getContext('2d'),W,H,N=[],m={x:-999,y:-999},S;
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function col(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
+function size(){var r=c.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+S={x:W*(W<760?.78:.8),y:H*.42,r:Math.min(W,H)*.09};
+N=[];var n=Math.round(Math.min(70,W/16));for(var i=0;i<n;i++)N.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35})}
+function draw(){x.clearRect(0,0,W,H);var a=col('--accent'),s=col('--sun');
+var g=x.createRadialGradient(S.x,S.y,S.r*.4,S.x,S.y,S.r*3);g.addColorStop(0,s+'55');g.addColorStop(1,s+'00');x.fillStyle=g;x.beginPath();x.arc(S.x,S.y,S.r*3,0,7);x.fill();
+x.fillStyle=s;x.beginPath();x.arc(S.x,S.y,S.r,0,7);x.fill();
+x.strokeStyle=a;x.fillStyle=a;
+for(var i=0;i<N.length;i++){var p=N[i];
+if(!still){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+var dx=m.x-p.x,dy=m.y-p.y,d=Math.hypot(dx,dy);if(d<160){p.x+=dx*.012;p.y+=dy*.012}}
+for(var j=i+1;j<N.length;j++){var q=N[j],e=Math.hypot(p.x-q.x,p.y-q.y);if(e<130){x.globalAlpha=(1-e/130)*.5;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
+var ds=Math.hypot(p.x-S.x,p.y-S.y);if(ds<S.r*3.2){x.globalAlpha=(1-ds/(S.r*3.2))*.7;x.strokeStyle=s;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(S.x,S.y);x.stroke();x.strokeStyle=a}
+x.globalAlpha=.9;x.beginPath();x.arc(p.x,p.y,2.4,0,7);x.fill()}
+x.globalAlpha=1;if(!still)requestAnimationFrame(draw)}
+addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+addEventListener('resize',function(){size();if(still)draw()});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){if(still)draw()});
+size();draw();
+})();
+</script>
+</body>
+</html>
